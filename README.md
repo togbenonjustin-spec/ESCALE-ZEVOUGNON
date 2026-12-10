@@ -10,3 +10,6 @@ Importer ce dossier dans un dépôt privé puis le lier au projet Vercel `escale
 
 ## Réservations
 Les deux numéros indiqués par le client sont proposés. Le visiteur choisit un numéro, ouvre WhatsApp avec un message prérempli et doit confirmer lui-même l'envoi. La réservation n'est définitive qu'après réponse de l’établissement. Prix, horaires et programme ne figurent pas dans les fichiers fournis.
+
+
+Le site est connecté à Vercel pour son déploiement.
